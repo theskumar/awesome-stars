@@ -21,6 +21,7 @@
 - [Emacs Lisp](#emacs-lisp)
 - [Erlang](#erlang)
 - [F#](#f#)
+- [GLSL](#glsl)
 - [Git Attributes](#git-attributes)
 - [Go](#go)
 - [HTML](#html)
@@ -218,6 +219,10 @@
 ## F# # 
 
 - [artempyanykh/marksman](https://github.com/artempyanykh/marksman) - Write Markdown with code assist and intelligence in the comfort of your favourite editor.
+
+## GLSL 
+
+- [BenGFly/retina](https://github.com/BenGFly/retina) - A GPU path tracer written in Blood, built for AI agents that make films
 
 ## Git Attributes 
 
@@ -779,7 +784,8 @@
 
 ## Others 
 
-- [exomoon0/pi-roam-directory](https://github.com/exomoon0/pi-roam-directory) - A hand-verified, categorized directory of community plugins and apps for Pi Roam (Earendil)
+- [cyriltovena/leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.
+- [exomoon0/pi-roam-directory](https://github.com/exomoon0/pi-roam-directory) - A hand-verified, categorized directory of community plugins and apps for Pi Roam
 - [viewflow/seedkit](https://github.com/viewflow/seedkit) - Build any Django app — from a SaaS to a dashboard to an API — from a single sentence. An agent skill that wires packages, splits dev/prod settings, and adds CI.
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) - A skill file for removing AI tells from prose
 - [darylldoyle/html-report](https://github.com/darylldoyle/html-report) - Turn agent output into something a person will actually read. Self-contained, on-brand HTML reports focused by a lens and shaped by a projection.
@@ -1582,6 +1588,7 @@
 - [bfontaine/term2048](https://github.com/bfontaine/term2048) - :tada: 2048 in your terminal
 - [codingjoe/django-stdimage](https://github.com/codingjoe/django-stdimage) - Django Standardized Image Field
 - [spyoungtech/grequests](https://github.com/spyoungtech/grequests) - Requests + Gevent = &lt;3
+- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss.
 - [vikingco/django-states2](https://github.com/vikingco/django-states2) - State machine for django models.
 - [evansd/whitenoise](https://github.com/evansd/whitenoise) - Radically simplified static file serving for Python web apps
 - [mpasternak/django-monitio](https://github.com/mpasternak/django-monitio) - Unified, persistent user messages with live notifications via SSE for Django.
@@ -1927,7 +1934,6 @@
 - [alrra/dotfiles](https://github.com/alrra/dotfiles) - 💻 macOS dotfiles
 - [sindresorhus/pure](https://github.com/sindresorhus/pure) - Pretty, minimal and fast ZSH prompt
 - [pyenv/pyenv](https://github.com/pyenv/pyenv) - Simple Python version management
-- [papers-we-love/papers-we-love](https://github.com/papers-we-love/papers-we-love) - Papers from the computer science community to read and discuss.
 - [ANXS/the-ansibles](https://github.com/ANXS/the-ansibles) - One of the most extensive sets of ansible roles/examples, including a vagrant testbox and a setup to quickly run your full-featured and secured personal cloudbox.
 - [git-ftp/git-ftp](https://github.com/git-ftp/git-ftp) - Uses Git to upload only changed files to FTP servers.
 - [scmbreeze/scm_breeze](https://github.com/scmbreeze/scm_breeze) - Adds numbered shortcuts to the output git status, and much more
