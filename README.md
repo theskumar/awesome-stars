@@ -21,7 +21,6 @@
 - [Emacs Lisp](#emacs-lisp)
 - [Erlang](#erlang)
 - [F#](#f#)
-- [GLSL](#glsl)
 - [Git Attributes](#git-attributes)
 - [Go](#go)
 - [HTML](#html)
@@ -219,10 +218,6 @@
 ## F# # 
 
 - [artempyanykh/marksman](https://github.com/artempyanykh/marksman) - Write Markdown with code assist and intelligence in the comfort of your favourite editor.
-
-## GLSL 
-
-- [BenGFly/retina](https://github.com/BenGFly/retina) - A GPU path tracer written in Blood, built for AI agents that make films
 
 ## Git Attributes 
 
@@ -470,7 +465,6 @@
 - [github/markdown-toolbar-element](https://github.com/github/markdown-toolbar-element) - Markdown formatting buttons for text inputs.
 - [kgscialdone/facet](https://github.com/kgscialdone/facet) - Web components made simple and declarative
 - [leeoniya/uFuzzy](https://github.com/leeoniya/uFuzzy) - A tiny, efficient fuzzy search that doesn't suck
-- [phaserjs/phaser-box2d](https://github.com/phaserjs/phaser-box2d) - A high-performance, industry-standard 2D physics engine built on Box2D v3, delivering incredibly realistic and engaging web game experiences.
 - [bigskysoftware/htmx](https://github.com/bigskysoftware/htmx) - &lt;/&gt; htmx - high power tools for HTML
 - [not-an-aardvark/git-delete-squashed](https://github.com/not-an-aardvark/git-delete-squashed) - Delete branches that have been squashed and merged into main
 - [mingcute-design/mingcute-icons](https://github.com/mingcute-design/mingcute-icons) - Carefully designed icons for modern interfaces. MingCute is a simple, elegant open-source icon library built for web and mobile products.
@@ -785,7 +779,6 @@
 
 ## Others 
 
-- [exomoon0/pi-roam-directory](https://github.com/exomoon0/pi-roam-directory) - A hand-verified, categorized directory of community plugins and apps for Pi Roam
 - [viewflow/seedkit](https://github.com/viewflow/seedkit) - Build any Django app — from a SaaS to a dashboard to an API — from a single sentence. An agent skill that wires packages, splits dev/prod settings, and adds CI.
 - [hardikpandya/stop-slop](https://github.com/hardikpandya/stop-slop) - A skill file for removing AI tells from prose
 - [darylldoyle/html-report](https://github.com/darylldoyle/html-report) - Turn agent output into something a person will actually read. Self-contained, on-brand HTML reports focused by a lens and shaped by a projection.
@@ -906,6 +899,8 @@
 
 ## Python 
 
+- [BenGFly/retina](https://github.com/BenGFly/retina) - A GPU path tracer written in Blood, built for AI agents that make films
+- [exomoon0/pi-roam-directory](https://github.com/exomoon0/pi-roam-directory) - A hand-verified, categorized directory of community plugins and apps for Pi Roam
 - [petergyang/video-explainer](https://github.com/petergyang/video-explainer) - Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style
 - [RoRep1ay/django-n-1-jev](https://github.com/RoRep1ay/django-n-1-jev) - 
 - [TencentCloud/Octop](https://github.com/TencentCloud/Octop) - A smarter, self-hosted AI assistant — multi-user, multi-agent.
@@ -1087,7 +1082,7 @@
 - [joshuadavidthomas/django-bird](https://github.com/joshuadavidthomas/django-bird) - High-flying components for perfectionists with deadlines
 - [pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai) - How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.
 - [grantjenks/python-diskcache](https://github.com/grantjenks/python-diskcache) - Python disk-backed cache (Django-compatible). Faster than Redis and Memcached. Pure-Python.
-- [emmett-framework/granian](https://github.com/emmett-framework/granian) - A Rust HTTP server for Python applications
+- [emmett-framework/granian](https://github.com/emmett-framework/granian) - The Rust HTTP server for Python applications
 - [RightTyper/RightTyper](https://github.com/RightTyper/RightTyper) - A fast and efficient type assistant for Python, including tensor shape inference
 - [JoshData/python-email-validator](https://github.com/JoshData/python-email-validator) - A robust email syntax and deliverability validation library for Python.
 - [aiola-lab/whisper-ner](https://github.com/aiola-lab/whisper-ner) - Official implementation of "WhisperNER: Unified Open Named Entity and Speech Recognition"
@@ -1765,7 +1760,7 @@
 
 ## Rust 
 
-- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.14 replacement in safe Rust. 56 input and 83 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
+- [weavon/weavon](https://github.com/weavon/weavon) - Drop-in Pandoc 3.15 replacement in safe Rust. 67 input and 86 output formats, Lua 5.4, citeproc, built-in PDF engine, RAG chunker, diff, lint, and WebAssembly.
 - [gabrielkoerich/git-cow](https://github.com/gabrielkoerich/git-cow) - Git worktrees that share files through copy-on-write clones (APFS, XFS, btrfs, ReFS). A git subcommand and a Rust crate
 - [DeepanshuMishraa/leaf](https://github.com/DeepanshuMishraa/leaf) - Read PDFs, markdown files and web articles in the terminal.
 - [garrytan/designcraft](https://github.com/garrytan/designcraft) - DesignCraft: An open-source page and layout design editor written by scratch in pure Rust
