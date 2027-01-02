@@ -2734,6 +2734,7 @@
 
 ## others 
 
+- [DeepanshuMishraa/bloodmail](https://github.com/DeepanshuMishraa/bloodmail) - A local-first native desktop mail and calendar client for Gmail, Outlook, Fastmail, and custom IMAP/SMTP/DAV, written in Blood.
 - [vincentkoc/blood-anything](https://github.com/vincentkoc/blood-anything) - 🩸 Port one function at a time to Blood. Record the original, compile the port, and catch behavior changes before switching.
 - [cyriltovena/leech](https://github.com/cyriltovena/leech) - A native macOS disk explorer built with Blood and Metal. Find large files, review worktrees and clear build caches.
 - [Mdx2025/prisma-render](https://github.com/Mdx2025/prisma-render) - 
