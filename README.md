@@ -71,6 +71,7 @@
 
 ## C 
 
+- [DeepanshuMishraa/bloodmail](https://github.com/DeepanshuMishraa/bloodmail) - A local-first native desktop mail and calendar client for Gmail, Outlook, Fastmail, and custom IMAP/SMTP/DAV, written in Blood.
 - [anomalyco/blood](https://github.com/anomalyco/blood) - A stupidly fast language for building anything.
 - [stencil-hq/dquickts](https://github.com/stencil-hq/dquickts) - QuickJS with durable execution: suspend running JS, snapshot the whole heap, resume it in another process. Native TypeScript, a REPL that survives restarts, Rust bindings.
 - [semgrep/semgrep](https://github.com/semgrep/semgrep) - Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.
@@ -427,7 +428,6 @@
 ## JavaScript 
 
 - [vincentkoc/blood-anything](https://github.com/vincentkoc/blood-anything) - 🩸 Port one function at a time to Blood. Record the original, compile the port, and catch behavior changes before switching.
-- [BenGFly/retina](https://github.com/BenGFly/retina) - A GPU path tracer written in Blood, built for AI agents that make films
 - [ibelick/skills](https://github.com/ibelick/skills) - Making things with agents.
 - [ikhattab/md-preview](https://github.com/ikhattab/md-preview) - A fast, private, browser-only markdown editor with live preview, math, and Mermaid diagrams.
 - [nicobailon/pi-web-access](https://github.com/nicobailon/pi-web-access) - Web search and content extraction extension for Pi coding agent
@@ -897,6 +897,7 @@
 
 ## Python 
 
+- [BenGFly/retina](https://github.com/BenGFly/retina) - A GPU path tracer written in Blood, built for AI agents that make films
 - [exomoon0/pi-roam-directory](https://github.com/exomoon0/pi-roam-directory) - A categorized directory of community plugins and apps for Pi Roam
 - [Mdx2025/prisma-render](https://github.com/Mdx2025/prisma-render) - 
 - [petergyang/video-explainer](https://github.com/petergyang/video-explainer) - Turn any topic, doc, codebase, or URL into a crisp 1-minute explainer video in Motion, Illustrated, or 3D style
